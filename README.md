@@ -1,156 +1,335 @@
+
 # NovaDesk — Du SOHO à la multinationale
 
-**Homelab IT | Administration systèmes et réseaux | Modern Workplace | Cybersécurité**
+**IT Homelab | System & Network Administration | Modern Workplace | Cybersecurity**
 
-![Missions](https://img.shields.io/badge/Missions-92-2563eb)
-![Étapes](https://img.shields.io/badge/%C3%89tapes-14-2563eb)
-![Type](https://img.shields.io/badge/Projet-Homelab-475569)
+![GLPI](https://img.shields.io/badge/GLPI-ITSM%20%26%20ITAM-2563EB)
 ![Microsoft](https://img.shields.io/badge/Microsoft-365-0078D4)
-![Cisco](https://img.shields.io/badge/Cisco-Packet%20Tracer-049fd9)
+![Cisco](https://img.shields.io/badge/Cisco-Networking-049FD9)
+![Linux](https://img.shields.io/badge/Linux-Debian-FCC624)
+![PowerShell](https://img.shields.io/badge/PowerShell-Automation-5391FE)
+![Hyper-V](https://img.shields.io/badge/Hyper--V-Virtualization-0078D4)
+![Status](https://img.shields.io/badge/Projet-En%20cours-22C55E)
 
-## Présentation du projet
+## Présentation
 
-NovaDesk est mon projet personnel de laboratoire informatique. Son objectif est de concevoir, déployer, administrer, sécuriser et faire évoluer le système d'information d'une entreprise fictive, depuis un petit bureau de cinq personnes (SOHO — *Small Office / Home Office*) jusqu'à une multinationale de 5 000 collaborateurs.
+NovaDesk est un projet personnel de laboratoire informatique simulant la création, l'administration, la sécurisation et l'évolution du système d'information d'une entreprise fictive.
 
-Le projet repose sur **92 missions progressives réparties en 14 étapes de croissance**. Contrairement à une série de laboratoires indépendants, chaque mission répond à un nouveau besoin métier et s'appuie sur l'infrastructure, les identités, les données et les procédures des étapes précédentes.
+L'objectif est de reproduire les problématiques rencontrées par un service informatique, depuis l'ouverture d'un premier bureau de cinq collaborateurs jusqu'à une infrastructure internationale hybride et multisite.
 
-Je me place dans le rôle du service informatique de NovaDesk : support aux utilisateurs, administration des systèmes et des réseaux, gestion des identités et des postes de travail, automatisation, sécurité et gouvernance des services cloud.
+Chaque mission répond à un besoin métier concret et s'appuie sur les configurations, les équipements et les services précédemment mis en place.
 
-| Situation initiale | Architecture cible fictive |
-| --- | --- |
-| 5 collaborateurs | 5 000 collaborateurs |
-| 5 postes de travail | 5 000 postes de travail |
-| 1 bureau à Paris | 5 sites dans 4 pays |
-| Organisation locale | Système d'information hybride et multisite |
-| Support de proximité | Support central et équipes IT locales |
+Ce projet privilégie la pratique, la résolution de problèmes, l'automatisation et la documentation technique.
 
-> **Périmètre :** les effectifs et les sites représentent le scénario pédagogique. Les manipulations sont effectuées sur un pilote de laboratoire de taille réduite, et non sur une infrastructure de production de 5 000 postes.
+> NovaDesk est une entreprise entièrement fictive. Les configurations sont réalisées dans un environnement de laboratoire à échelle réduite.
 
-## Évolution de l'infrastructure
+## Objectifs professionnels
+
+Développer des compétences opérationnelles dans les domaines suivants :
+
+- Support informatique et gestion des incidents.
+- Administration systèmes et réseaux.
+- Gestion des identités et des habilitations.
+- Administration Microsoft 365.
+- Gestion moderne des terminaux.
+- Sécurité des systèmes et des données.
+- Automatisation et scripting.
+- Diagnostic et résolution de problèmes.
+- Documentation et exploitation informatique.
+
+## Réalisations documentées
+
+Les liens ci-dessous permettent de consulter les configurations réalisées, les résultats obtenus et les preuves techniques associées.
+
+| Mission | Réalisation | Technologies | Documentation |
+|---|---|---|---|
+| L001 | Initialisation de NovaDesk et structuration du support informatique | GLPI, ITSM, ITAM, RBAC | [Consulter](./Preuves/L001/README.md) |
+
+Cette section est enrichie progressivement avec les réalisations effectivement testées et documentées.
+
+## Évolution de l'entreprise
+
+| Situation initiale | Architecture cible |
+|---|---|
+| 5 collaborateurs | 5 000 collaborateurs fictifs |
+| 5 postes de travail | Parc informatique multiplateforme |
+| Un bureau à Paris | Infrastructure internationale |
+| Réseau local | Réseau multisite sécurisé |
+| Identités locales | Identités hybrides |
+| Support de proximité | Support centralisé |
+| Infrastructure locale | Infrastructure hybride et cloud |
+
+Les effectifs représentent le scénario métier. Ils ne correspondent pas au volume réel des équipements déployés dans le laboratoire.
+
+## Architecture et évolution technique
 
 ```mermaid
 flowchart TD
-    A[SOHO - 5 collaborateurs] --> B[Réseau local et segmentation]
-    B --> C[Windows Server et Active Directory]
-    C --> D[Infrastructure multisite et accès distant]
-    D --> E[Microsoft 365 et collaboration]
-    E --> F[Identité hybride et Microsoft Entra ID]
-    F --> G[Intune et gestion multiplateforme]
-    G --> H[Standardisation et support avancé]
-    H --> I[Purview et Defender]
-    I --> J[Copilot et gouvernance des agents]
-    J --> K[Multinationale - cible fictive de 5 000 collaborateurs]
+    A["Création de NovaDesk"] --> B["GLPI - Support et inventaire"]
+    B --> C["Infrastructure réseau Cisco"]
+    C --> D["Hyper-V et Windows Server"]
+    D --> E["Active Directory et services réseau"]
+    E --> F["Infrastructure multisite"]
+    F --> G["Microsoft 365 et collaboration"]
+    G --> H["Microsoft Entra ID"]
+    H --> I["Microsoft Intune et gestion des terminaux"]
+    I --> J["Automatisation et support avancé"]
+    J --> K["Cybersécurité et gouvernance"]
+    K --> L["Copilot et intelligence artificielle"]
+    L --> M["Infrastructure internationale hybride"]
 ```
 
-L'infrastructure est progressivement étendue de Paris à Lyon, puis à Genève, Montréal et Singapour. Les documents créés dans le petit bureau servent ensuite aux exercices de migration vers le serveur de fichiers, à la collaboration Microsoft 365, à la protection des données et, enfin, à la gouvernance de l'intelligence artificielle.
+Ce schéma représente la trajectoire technique du projet, et non une architecture déjà entièrement déployée.
 
-## Feuille de route — 92 missions
+## Technologies et compétences
 
-| Étape | Évolution de NovaDesk | Effectif cible | Missions | Périmètre technique |
-| :---: | --- | ---: | --- | --- |
-| 01 | Création du bureau | 5 | L001–L004 | Inventaire, droits, support, restauration |
-| 02 | Premières embauches | 15 | L005–L008 | LAN, IPv4, VLSM, VLAN, trunks, STP, LACP |
-| 03 | Création du service informatique | 50 | L009–L013 | Hyper-V, AD DS, DNS, SMB, NTFS, GPO, délégation |
-| 04 | Ouverture de Lyon et télétravail | 120 | L014–L024 | Réplication AD, DHCP, DFS, routage, VPN, sauvegarde |
-| 05 | Messagerie commune | 250 | L025–L031 | Microsoft 365, Entra ID, MFA, Exchange Online |
-| 06 | Collaboration et partenaires | 400 | L032–L036 | Teams, SharePoint, OneDrive, invités, sauvegarde cloud |
-| 07 | Unification des identités | 600 | L037–L040 | Accès conditionnel, PIM, SSPR, synchronisation hybride |
-| 08 | Déploiement moderne des postes | 900 | L041–L047 | Intune, conformité, Windows Autopilot |
-| 09 | Acquisition de la filiale de Genève | 1 200 | L048–L053 | macOS, iOS/iPadOS, Android Enterprise, BYOD, MAM |
-| 10 | Standardisation du parc | 1 800 | L054–L062 | BitLocker, LAPS, applications, mises à jour, Windows 365 |
-| 11 | Support central et équipes IT locales | 2 500 | L063–L072 | RBAC, Intune avancé, PowerShell, Graph, diagnostic |
-| 12 | Ouverture de Montréal | 3 500 | L073–L080 | Microsoft Purview, DLP, classification, audit, eDiscovery |
-| 13 | Incident de sécurité coordonné | 4 500 | L081–L084 | Defender for Endpoint, Defender XDR, sécurité de la messagerie |
-| 14 | Ouverture de Singapour | 5 000 | L085–L092 | Microsoft 365 Copilot, Copilot Studio, Agent 365, Security Copilot |
+Les technologies suivantes constituent le périmètre d'apprentissage du projet. Leur présence dans cette section ne signifie pas qu'elles ont toutes été déployées ou maîtrisées.
 
-## Technologies et compétences travaillées
+### ITSM et gestion du parc informatique
 
-| Domaine | Technologies et fonctionnalités au programme |
-| --- | --- |
-| Réseaux Cisco | Packet Tracer, IPv4/IPv6, VLSM, VLAN, 802.1Q, STP, EtherChannel/LACP, SSH, OSPF, routes statiques, ACL, Wi-Fi |
-| Systèmes et virtualisation | Hyper-V, Windows 11, Windows Server, AD DS, OU, GPO, DNS, DHCP, DFS, SMB, permissions NTFS, réplication, sauvegarde et restauration |
-| Identités et accès (IAM) | Microsoft Entra ID, MFA, Conditional Access, SSPR, PIM, unités administratives, groupes dynamiques, Entra Connect Sync / Cloud Sync |
-| Microsoft 365 | Exchange Online, Outlook, Teams, SharePoint Online, OneDrive, Microsoft 365 Backup, gestion des licences et des services |
-| Gestion des terminaux (UEM/MDM/MAM) | Microsoft Intune, Windows Autopilot, Windows 365 Cloud PC, macOS, iOS/iPadOS, Android Enterprise, BYOD, profils de configuration et conformité |
-| Gestion avancée des postes | Remote Help, Endpoint Privilege Management, Enterprise App Management, Cloud PKI, Microsoft Tunnel for MAM, Endpoint Analytics, Remediations |
-| Sécurité des terminaux | BitLocker, Windows Hello for Business, Windows LAPS, Microsoft Defender Antivirus, ASR, App Control, Defender for Endpoint |
-| Sécurité et gouvernance des données | Microsoft Purview, étiquettes de confidentialité, DLP, rétention, audit, eDiscovery, Defender for Office 365, Defender XDR |
-| Automatisation et diagnostic | PowerShell, Microsoft Graph, KQL, opérations de masse, rapports, journaux, investigation et remédiation |
-| Intelligence artificielle | Microsoft 365 Copilot, Copilot Chat, Copilot Studio, Agent Registry, Entra Agent ID, Agent 365, Security Copilot, gouvernance des accès et des coûts |
-| Support et exploitation IT | Inventaire, tickets, gestion des demandes et incidents, onboarding/offboarding, documentation, recette technique, retour arrière |
+- GLPI
+- Gestion des utilisateurs et des groupes
+- Gestion des entités et des emplacements
+- Inventaire informatique
+- Gestion des incidents et des demandes
+- Gestion des habilitations et RBAC
+- Onboarding et offboarding
+- Documentation et base de connaissances
+
+### Réseaux et infrastructure Cisco
+
+- Cisco Packet Tracer
+- IPv4 et IPv6
+- Subnetting et VLSM
+- VLAN et trunks 802.1Q
+- STP et EtherChannel
+- Routage statique et OSPF
+- DHCP et DNS
+- ACL et segmentation réseau
+- SSH et administration distante
+- VPN et infrastructure multisite
+
+### Administration systèmes
+
+- Windows 11
+- Windows Server
+- Linux et Debian
+- Hyper-V
+- Active Directory Domain Services
+- Unités organisationnelles et groupes
+- Group Policy Objects
+- Permissions NTFS et SMB
+- DFS et réplication
+- Sauvegarde et restauration
+
+### Identités et sécurité des accès
+
+- Microsoft Entra ID
+- Authentification multifacteur
+- Conditional Access
+- Privileged Identity Management
+- Self-Service Password Reset
+- Groupes dynamiques
+- Entra Connect Sync et Cloud Sync
+- Identités hybrides
+- Principe du moindre privilège
+
+### Microsoft 365
+
+- Exchange Online
+- Microsoft Teams
+- SharePoint Online
+- OneDrive
+- Gestion des utilisateurs et des licences
+- Collaboration interne et externe
+- Administration et sécurisation des services
+
+### Modern Workplace et gestion des terminaux
+
+- Microsoft Intune
+- Windows Autopilot
+- Windows 365
+- MDM et MAM
+- macOS
+- iOS et iPadOS
+- Android Enterprise
+- BYOD
+- Politiques de conformité
+- Profils de configuration
+- Déploiement d'applications
+- Gestion des mises à jour
+- Remote Help
+- Endpoint Privilege Management
+
+### Cybersécurité et gouvernance
+
+- Microsoft Defender for Endpoint
+- Microsoft Defender XDR
+- Microsoft Defender for Office 365
+- Microsoft Purview
+- BitLocker
+- Windows LAPS
+- Windows Hello for Business
+- Attack Surface Reduction
+- Application Control
+- Data Loss Prevention
+- Classification et protection des données
+- Audit et eDiscovery
+
+### Automatisation et diagnostic
+
+- PowerShell
+- Bash
+- Python
+- Microsoft Graph
+- KQL
+- Interfaces en ligne de commande
+- Automatisation des tâches administratives
+- Analyse des journaux
+- Opérations de masse
+- Diagnostic et remédiation
+
+### Intelligence artificielle et gouvernance
+
+- Microsoft 365 Copilot
+- Copilot Chat
+- Copilot Studio
+- Microsoft Agent 365
+- Microsoft Security Copilot
+- Gouvernance des agents
+- Gestion des accès et des coûts
+- Protection des données utilisées par l'IA
 
 ## Environnement de laboratoire
 
-Le pilote est dimensionné pour un ordinateur hôte disposant de **32 Go de RAM et de 500 Go de stockage disponible**. Les machines virtuelles sont activées en fonction des besoins des missions.
+| Composant | Utilisation |
+|---|---|
+| Windows 11 Pro | Poste principal d'administration |
+| Intel Core i5-12600K | Processeur de l'environnement hôte |
+| 32 Go de RAM | Exécution des machines virtuelles |
+| 500 Go de stockage | Espace dédié au laboratoire |
+| Hyper-V | Virtualisation des infrastructures |
+| Debian | Hébergement de GLPI et services Linux |
+| GLPI | Gestion du parc et du support informatique |
+| Cisco Packet Tracer | Simulation des infrastructures réseau |
+| Microsoft 365 | Administration des services cloud |
+| Fedora | Environnement Linux complémentaire |
+| MacBook | Administration et tests macOS |
+| Android et iOS | Tests de gestion des terminaux mobiles |
 
-- **Hyper-V** : contrôleurs de domaine DC1/DC2, serveur de fichiers FS1, postes clients Windows, routeurs et machines temporaires de synchronisation ou de déploiement.
-- **Cisco Packet Tracer** : conception, simulation et validation du réseau Cisco. Le réseau simulé est distinct du réseau réellement exécuté dans Hyper-V.
-- **Microsoft 365** : tenant de laboratoire et services accessibles selon les licences disponibles.
-- **Terminaux physiques** : Mac et deux appareils mobiles, selon leur compatibilité et les conditions d'inscription.
+Les ressources virtuelles sont mobilisées progressivement selon les besoins techniques.
 
-Les fonctionnalités soumises à des licences spécifiques, à du matériel spécialisé ou à des programmes d'inscription professionnels sont testées uniquement lorsque les prérequis sont réunis. À défaut, leur conception et leurs limites peuvent être documentées sans prétendre à un déploiement effectif.
+Les fonctionnalités nécessitant des licences spécifiques, du matériel supplémentaire ou des prérequis particuliers sont testées lorsque les conditions le permettent. À défaut, leurs limites et leur conception sont documentées.
 
-## Méthodologie et documentation
+## Méthodologie
 
-Chaque mission suit une démarche proche d'une intervention informatique en entreprise :
+Chaque intervention suit un processus inspiré des pratiques professionnelles.
 
-1. Identifier le besoin métier et les prérequis techniques.
-2. Concevoir ou modifier l'infrastructure existante.
-3. Configurer les services dans un environnement de test.
-4. Vérifier le fonctionnement, les droits autorisés et interdits, et les scénarios de panne pertinents.
-5. Documenter les résultats, les limites et les procédures de retour arrière.
-6. Mettre à jour l'inventaire, les schémas et les procédures avant de poursuivre la croissance de NovaDesk.
+```mermaid
+flowchart LR
+    A["Besoin métier"] --> B["Analyse"]
+    B --> C["Configuration"]
+    C --> D["Tests"]
+    D --> E{"Résultat conforme ?"}
+    E -->|Non| F["Diagnostic et correction"]
+    F --> D
+    E -->|Oui| G["Documentation"]
+    G --> H["Validation"]
+```
 
-Les éléments destinés au portfolio sont les schémas réseau versionnés, les plans IP, les configurations, les scripts, les matrices de droits, les tickets, les procédures et les captures de tests anonymisées.
+La démarche comprend :
 
-### Organisation documentaire envisagée
+1. Analyse du besoin et des prérequis.
+2. Identification des contraintes techniques.
+3. Conception de la solution.
+4. Configuration dans le laboratoire.
+5. Tests fonctionnels et vérification des accès.
+6. Diagnostic et correction des anomalies.
+7. Documentation des résultats.
+8. Mise à jour de l'infrastructure et de l'inventaire.
+
+Les procédures de retour arrière sont documentées lorsque les interventions le nécessitent.
+
+## Documentation et preuves techniques
+
+Les réalisations sont documentées à travers différents supports :
+
+- Captures d'écran ciblées.
+- Configurations réseau.
+- Fichiers Cisco Packet Tracer.
+- Scripts d'automatisation.
+- Exports de configuration.
+- Plans d'adressage IP.
+- Schémas d'architecture.
+- Tickets GLPI.
+- Procédures techniques.
+- Rapports de diagnostic.
+- Résultats des tests fonctionnels.
+
+Chaque mission dispose de sa propre documentation, avec son contexte, ses objectifs, les actions réalisées, les résultats obtenus et les compétences mobilisées.
+
+Les preuves sont sélectionnées afin de privilégier la lisibilité et la pertinence technique plutôt que la quantité.
+
+## Organisation du dépôt
 
 ```text
 NovaDesk/
 ├── README.md
-├── inventaire/       # Équipements, utilisateurs fictifs et sites
-├── decisions/        # Architecture, plan IP et choix techniques
-├── procedures/       # Support, déploiement et récupération
-├── donnees-test/     # Documents métier fictifs
-└── preuves/          # Dossiers L001 à L092 : résultats et justificatifs
+│
+├── Données-tests/
+│   └── Données métier fictives
+│
+├── Réseau/
+│   └── Maquettes et configurations réseau
+│
+└── Preuves/
+    └── L001/
+        ├── README.md
+        └── Captures/
 ```
 
-Cette organisation est une proposition de publication fondée sur le carnet du projet ; les dossiers seront alimentés selon l'avancement réel.
+L'arborescence évolue progressivement avec l'intégration de nouveaux services, scripts, exports et documents techniques.
 
-## Suivi de l'avancement
+## Validation des réalisations
 
-Les 92 missions constituent le parcours prévu. Le statut de chaque résultat est renseigné au fil des tests :
+Afin de distinguer la pratique effective de la préparation théorique, les résultats peuvent être identifiés selon différents statuts.
 
 | Statut | Signification |
-| --- | --- |
-| Réalisé | Manipulation effectuée et résultat vérifié |
-| Simulation | Résultat obtenu dans un simulateur ou un scénario identifié |
-| Préparé | Conception ou procédure documentée, sans déploiement |
-| Bloqué | Prérequis, matériel, accès ou licence manquant |
+|---|---|
+| Validé | Configuration effectuée et résultat vérifié |
+| Simulation | Résultat obtenu dans un environnement simulé |
+| En cours | Configuration ou tests en cours |
+| Documenté | Solution étudiée et documentée sans déploiement |
+| Bloqué | Prérequis technique, matériel ou licence manquant |
 
-Aucun résultat n'est considéré comme acquis uniquement parce qu'il figure dans le programme. Les preuves publiées permettent de distinguer les compétences pratiquées des fonctionnalités étudiées ou préparées.
+Une technologie n'est pas considérée comme maîtrisée uniquement parce qu'elle figure dans le périmètre du projet.
 
-## Validation finale du projet
+## Certifications et développement professionnel
 
-La recette finale vise à relier les différentes briques du système d'information autour de six parcours métier :
+Le projet NovaDesk contribue à la préparation et à la mise en pratique des connaissances associées aux certifications et référentiels suivants :
 
-- L'arrivée d'un collaborateur, de la création de son identité à la mise à disposition d'un poste conforme.
-- La collaboration sécurisée avec un partenaire externe et le retrait de ses accès.
-- L'accès aux ressources depuis une agence distante ou en télétravail.
-- La détection, l'investigation et le traitement d'un incident de sécurité simulé.
-- La restauration d'une donnée et la vérification de son intégrité et de ses permissions.
-- L'utilisation d'un agent IA dans le respect des droits, de la gouvernance et du suivi des coûts.
+- Cisco CCNA
+- Microsoft MD-102 — Endpoint Administrator
+- Microsoft AB-650
+- CompTIA A+
+- ITIL
 
-## Objectifs professionnels
-
-Ce projet s'inscrit dans ma montée en compétences vers les métiers du support informatique, de l'administration systèmes et réseaux et de l'administration Microsoft 365 / Modern Workplace.
-
-Le parcours est notamment conçu pour mettre en pratique des connaissances liées aux certifications **Cisco CCNA**, **Microsoft MD-102** et **Microsoft AB-650**, ainsi qu'aux fondamentaux CompTIA A+ et aux pratiques ITIL. Il ne constitue pas une validation officielle de ces certifications.
+Le projet constitue un environnement complémentaire de pratique et ne remplace pas les examens officiels de certification.
 
 ## Sécurité et confidentialité
 
-NovaDesk est une entreprise fictive. Les exercices sont menés dans des environnements de laboratoire autorisés et utilisent des données de test. Les informations personnelles, mots de passe, jetons, clés de récupération, identifiants sensibles et autres secrets ne sont pas destinés à être publiés dans ce dépôt.
+Toutes les manipulations sont réalisées dans des environnements de laboratoire autorisés.
+
+Les collaborateurs, les équipements et les données métier de NovaDesk sont fictifs.
+
+Aucun mot de passe, jeton API, secret d'application, certificat privé, clé de récupération ou autre information sensible ne doit être publié dans ce dépôt.
+
+## Finalité du projet
+
+Construire progressivement une infrastructure informatique cohérente, administrable, sécurisée et documentée, tout en développant une autonomie croissante dans la résolution de problématiques techniques.
+
+NovaDesk a vocation à démontrer des compétences pratiques à travers des réalisations vérifiables, plutôt qu'une simple liste de connaissances théoriques.
 
 ---
 
-**NovaDesk — 92 missions, 14 étapes, un seul système d'information.**
+**NovaDesk — Une entreprise fictive, des compétences techniques réelles.**
