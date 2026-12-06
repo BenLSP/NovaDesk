@@ -118,7 +118,7 @@ repris et agrandi lors de L008.
 
 La seconde partie de la clôture confirme l'approbation de Léa, le compte
 rendu technique d'Alice, l'ajout de `Network.pkt` et l'acceptation de la
-solution. Les scénarios ARP/ICMP et de coupure y sont documentés comme
+solution. Cette approbation clôt le ticket `OUV-ND-001`. Les scénarios ARP/ICMP et de coupure y sont documentés comme
 réalisés ; les captures Packet Tracer directes restent néanmoins les
 preuves techniques les plus utiles à conserver.
 
@@ -165,6 +165,6 @@ les écrans IPv4 de `.102` à `.104` et l'association PC/port.
 
 L003 — Traitement du premier ticket client NovaDesk.
 
-Le ticket `OUV-ND-001` reste ouvert jusqu'à la validation finale de
-l'intervention.
+Le ticket `OUV-ND-001` est clôturé après l'approbation de la solution
+par Léa Martin.
 
