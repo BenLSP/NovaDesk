@@ -1,0 +1,3 @@
+Comparaison des fichiers DONNÉES-TESTS\SALES\L003\DEV-001.pdf et PREUVES\L005\DEV-001.PDF
+FC : aucune différence trouvée
+
