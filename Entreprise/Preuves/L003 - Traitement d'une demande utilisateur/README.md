@@ -44,9 +44,11 @@ Les livrables fictifs suivants ont été créés pour la mission :
 - [DEV-001.docx](../../Données-tests/Sales/L003/DEV-001.docx)
 - [DEV-001.pdf](../../Données-tests/Sales/L003/DEV-001.pdf)
 
-Le chemin de référence est :
+Les chemins de référence sont :
 
-`Entreprise/Données-tests/Sales/DEV-001.pdf`
+- `Entreprise/Données-tests/Sales/L003/DEV-001.txt`
+- `Entreprise/Données-tests/Sales/L003/DEV-001.docx`
+- `Entreprise/Données-tests/Sales/L003/DEV-001.pdf`
 
 Une copie du PDF a été volontairement placée dans le mauvais dossier `Technical`. Alice a confirmé que le fichier s'ouvrait correctement, identifié le chemin de référence puis supprimé la copie mal placée. Le devis reste disponible dans `Sales`.
 
@@ -87,7 +89,7 @@ Le ticket est passé à l'état **Résolu** puis a été approuvé par le demand
 <details>
 <summary>Afficher les éléments conservés</summary>
 
-- Les deux versions du devis `DEV-001` sont conservées à la racine de ce dossier.
+- Les livrables du devis `DEV-001` sont conservés dans `Entreprise/Données-tests/Sales/L003/` aux formats texte, Word et PDF.
 - Les captures GLPI montrent la demande, l'attribution, le diagnostic, le statut résolu et l'approbation finale.
 - Le fichier de contrôle de restauration n'est pas conservé ici, car il ne contient aucune donnée métier et n'est utilisé que pour la simulation.
 
@@ -97,7 +99,7 @@ Le ticket est passé à l'état **Résolu** puis a été approuvé par le demand
 
 La demande de Bilal a été traitée et clôturée. Le devis fictif `DEV-001` est disponible à son emplacement de référence, la copie erronée a été supprimée, la restauration du fichier de contrôle a été validée et Bilal a approuvé la solution.
 
-Les fichiers `DEV-001.txt` et `DEV-001.pdf` restent disponibles dans le dossier métier `Sales` pour leur réutilisation lors de L007.
+Les fichiers `DEV-001.txt` et `DEV-001.pdf` restent disponibles dans le dossier métier `Sales/L003` pour leur réutilisation lors de [L005](../L005%20-%20Vérification%20technique%20de%20l'intégrité%20documentaire/README.md).
 
 ## Prochaine mission
 

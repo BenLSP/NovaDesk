@@ -19,6 +19,15 @@ L'objectif est de développer des compétences opérationnelles par la pratique,
 
 > Les effectifs représentent un scénario pédagogique. Les manipulations sont réalisées dans un environnement de laboratoire à échelle réduite.
 
+## Réalisations techniques
+
+Les réalisations ci-dessous sont documentées par des configurations, tests et captures. Elles se distinguent des objectifs d'apprentissage et de l'architecture cible présentés plus loin dans ce README.
+
+- [L006 — Déménagement du siège et évolution du réseau](./Entreprise/Preuves/L006%20-%20D%C3%A9m%C3%A9nagement%20du%20si%C3%A8ge%20et%20%C3%A9volution%20du%20r%C3%A9seau/README.md) : mise à jour du parc dans GLPI, segmentation VLAN, routage inter-VLAN et isolation du réseau invité par ACL.
+- [L003 — Traitement d'une demande utilisateur](./Entreprise/Preuves/L003%20-%20Traitement%20d'une%20demande%20utilisateur/README.md) : traitement d'un ticket GLPI, diagnostic documentaire et test de restauration contrôlé.
+- [L005 — Vérification technique de l'intégrité documentaire](./Entreprise/Preuves/L005%20-%20V%C3%A9rification%20technique%20de%20l'int%C3%A9grit%C3%A9%20documentaire/README.md) : recette CMD reproductible avec comparaison binaire et contrôle SHA-256.
+- [L001 — Création de l'entreprise et du service informatique](./Entreprise/Preuves/L001%20-%20Cr%C3%A9ation%20de%20l'entreprise%20et%20du%20service%20informatique/README.md) et [L002 — Construction et validation du réseau](./Entreprise/Preuves/L002%20-%20Construction%20et%20validation%20du%20r%C3%A9seau/README.md) : fondations GLPI, inventaire et LAN Cisco documenté.
+
 ## Portfolio technique
 
 ### [Consulter les missions et les preuves techniques](./Entreprise/Preuves/)

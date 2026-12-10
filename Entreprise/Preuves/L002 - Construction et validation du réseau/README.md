@@ -85,7 +85,7 @@ test ne démontre pas une panne. Le ping depuis un poste du LAN réussit.
 
 La décision à faire approuver dans le suivi du ticket `OUV-ND-001` est
 préparée dans L002. Son application technique dans Active Directory et sur
-les partages réseau intervient dans L015.
+les partages réseau intervient dans une mission ultérieure dédiée.
 
 | Collaborateur | Droit Modification | Aucun accès |
 |---|---|---|
@@ -113,8 +113,8 @@ Le ticket doit contenir le réseau `10.77.0.0/24`, le nom
 `Network.pkt`, la décision d'accès approuvée et les captures de
 topologie et de l'état rétabli.
 
-Le fichier [Network.pkt](./Network.pkt) est inclus dans ce dossier. Il sera
-repris et agrandi lors de L008.
+Le fichier [Network.pkt](./Network.pkt) est inclus dans ce dossier. Il est
+repris et agrandi dans [L006](../L006%20-%20Déménagement%20du%20siège%20et%20évolution%20du%20réseau/README.md).
 
 La seconde partie de la clôture confirme l'approbation de Léa, le compte
 rendu technique d'Alice, l'ajout de `Network.pkt` et l'acceptation de la

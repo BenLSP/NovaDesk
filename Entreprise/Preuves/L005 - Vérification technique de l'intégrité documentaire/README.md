@@ -48,6 +48,10 @@ findstr /i /c:"DEV-001" "Données-tests\Sales\L003\DEV-001.txt"
 
 Le résultat affiche bien `DEV-001`.
 
+L'inventaire est conservé comme trace de l'exécution initiale : il mentionne
+encore le nom historique `test-restauration-L003.txt.txt`, avant la
+normalisation des fichiers de contrôle correspondants.
+
 ## 3. Comparaison binaire de la copie
 
 La comparaison a été exécutée avec :
