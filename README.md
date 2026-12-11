@@ -22,7 +22,8 @@ L'objectif est de développer des compétences opérationnelles par la pratique,
 ## Réalisations techniques
 
 Les réalisations ci-dessous sont documentées par des configurations, tests et captures. Elles se distinguent des objectifs d'apprentissage et de l'architecture cible présentés plus loin dans ce README.
-
+- [L008 — Diagnostic d’un échec de résolution DNS](./Entreprise/Preuves/L008%20-%20Diagnostic%20d%E2%80%99un%20%C3%A9chec%20de%20r%C3%A9solution%20DNS/README.md) : diagnostic réseau avec PowerShell, DNS, TCP et HTTP, isolation de la cause d'un échec de résolution et traitement du ticket GLPI.
+- [L007 — Inventaire PowerShell et contrôle du parc GLPI](./Entreprise/Preuves/L007%20-%20Inventaire%20PowerShell%20et%20contr%C3%B4le%20du%20parc%20GLPI/README.md) : inventaire matériel et système avec PowerShell, interrogation CIM, contrôle des volumes et vérification de l'unicité des actifs dans GLPI.
 - [L006 — Déménagement du siège et évolution du réseau](./Entreprise/Preuves/L006%20-%20D%C3%A9m%C3%A9nagement%20du%20si%C3%A8ge%20et%20%C3%A9volution%20du%20r%C3%A9seau/README.md) : mise à jour du parc dans GLPI, segmentation VLAN, routage inter-VLAN et isolation du réseau invité par ACL.
 - [L003 — Traitement d'une demande utilisateur](./Entreprise/Preuves/L003%20-%20Traitement%20d'une%20demande%20utilisateur/README.md) : traitement d'un ticket GLPI, diagnostic documentaire et test de restauration contrôlé.
 - [L005 — Vérification technique de l'intégrité documentaire](./Entreprise/Preuves/L005%20-%20V%C3%A9rification%20technique%20de%20l'int%C3%A9grit%C3%A9%20documentaire/README.md) : recette CMD reproductible avec comparaison binaire et contrôle SHA-256.
