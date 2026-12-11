@@ -41,7 +41,6 @@ La demande de Bilal a été enregistrée dans GLPI.
 Les livrables fictifs suivants ont été créés pour la mission :
 
 - [DEV-001.txt](../../Données-tests/Sales/L003/DEV-001.txt)
-- [DEV-001.docx](../../Données-tests/Sales/L003/DEV-001.docx)
 - [DEV-001.pdf](../../Données-tests/Sales/L003/DEV-001.pdf)
 
 Les chemins de référence sont :
