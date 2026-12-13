@@ -22,6 +22,7 @@ L'objectif est de développer des compétences opérationnelles par la pratique,
 ## Réalisations techniques
 
 Les réalisations ci-dessous sont documentées par des configurations, tests et captures. Elles se distinguent des objectifs d'apprentissage et de l'architecture cible présentés plus loin dans ce README.
+- [L009 — Déploiement du contrôleur de domaine AD DS et DNS](./Entreprise/Preuves/L009%20-%20D%C3%A9ploiement%20du%20contr%C3%B4leur%20de%20domaine%20AD%20DS%20et%20DNS/README.md) : installation de Windows Server 2025 sous Hyper-V, création de la forêt `ad.novadesk.test`, validation des services AD DS, DNS et Kerberos ainsi que des enregistrements DNS A et SRV, et suivi du serveur dans GLPI.
 - [L008 — Diagnostic d’un échec de résolution DNS](./Entreprise/Preuves/L008%20-%20Diagnostic%20d%E2%80%99un%20%C3%A9chec%20de%20r%C3%A9solution%20DNS/README.md) : diagnostic réseau avec PowerShell, DNS, TCP et HTTP, isolation de la cause d'un échec de résolution et traitement du ticket GLPI.
 - [L007 — Inventaire PowerShell et contrôle du parc GLPI](./Entreprise/Preuves/L007%20-%20Inventaire%20PowerShell%20et%20contr%C3%B4le%20du%20parc%20GLPI/README.md) : inventaire matériel et système avec PowerShell, interrogation CIM, contrôle des volumes et vérification de l'unicité des actifs dans GLPI.
 - [L006 — Déménagement du siège et évolution du réseau](./Entreprise/Preuves/L006%20-%20D%C3%A9m%C3%A9nagement%20du%20si%C3%A8ge%20et%20%C3%A9volution%20du%20r%C3%A9seau/README.md) : mise à jour du parc dans GLPI, segmentation VLAN, routage inter-VLAN et isolation du réseau invité par ACL.
@@ -100,6 +101,7 @@ flowchart LR
 | Intel Core i5-12600K / 32 Go RAM | Infrastructure de virtualisation |
 | 500 Go de stockage dédié | Machines virtuelles et données de laboratoire |
 | Hyper-V | Virtualisation des systèmes |
+| Windows Server 2025 | Contrôleur de domaine AD DS et DNS (`ND-SRV01`) |
 | Debian / Fedora | Administration Linux |
 | GLPI | Gestion du parc et du support informatique |
 | Cisco Packet Tracer | Simulation réseau |
