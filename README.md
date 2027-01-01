@@ -1,3 +1,4 @@
+
 # NovaDesk — Du SOHO à la multinationale
 
 **IT Homelab | Support IT | System & Network Administration | Modern Workplace**
@@ -15,30 +16,52 @@ NovaDesk est un projet personnel de laboratoire informatique reproduisant la cr�
 
 Chaque mission répond à un besoin métier et s'appuie sur les configurations, les équipements et les services des missions précédentes.
 
-L'objectif est de développer des compétences opérationnelles par la pratique, le diagnostic, la résolution d'incidents et la documentation technique.
+L'objectif est de développer des compétences opérationnelles par la pratique, le diagnostic, la résolution d'incidents, l'intégration de systèmes et la documentation technique.
 
 > Les effectifs représentent un scénario pédagogique. Les manipulations sont réalisées dans un environnement de laboratoire à échelle réduite.
 
-## Réalisations techniques
+## Réalisations techniques majeures
 
-Les réalisations ci-dessous sont documentées par des configurations, tests et captures. Elles se distinguent des objectifs d'apprentissage et de l'architecture cible présentés plus loin dans ce README.
-- [L011 — Intégration d'un poste Windows au domaine Active Directory](./Entreprise/Preuves/L011%20-%20Int%C3%A9gration%20d'un%20poste%20Windows%20au%20domaine%20Active%20Directory/README.md) : déploiement de Windows 11 Entreprise sous Hyper-V, diagnostic et correction d’un incident réseau, jonction au domaine, organisation du poste dans une OU, validation de l’authentification et des droits utilisateur standard, actualisation du parc et résolution du ticket GLPI.
-- [L010 — Administration des identités Active Directory](./Entreprise/Preuves/L010%20-%20Administration%20des%20identit%C3%A9s%20Active%20Directory/README.md) : structuration des OU, gestion de 15 identités, provisionnement en lot de dix comptes à partir d’une demande GLPI et d’un canevas PowerShell, contrôle des attributs et séparation des comptes administratifs.
-- [L009 — Déploiement du contrôleur de domaine AD DS et DNS](./Entreprise/Preuves/L009%20-%20D%C3%A9ploiement%20du%20contr%C3%B4leur%20de%20domaine%20AD%20DS%20et%20DNS/README.md) : installation de Windows Server 2025 sous Hyper-V, création de la forêt `ad.novadesk.test`, validation des services AD DS, DNS et Kerberos ainsi que des enregistrements DNS A et SRV, et suivi du serveur dans GLPI.
-- [L008 — Diagnostic d’un échec de résolution DNS](./Entreprise/Preuves/L008%20-%20Diagnostic%20d%E2%80%99un%20%C3%A9chec%20de%20r%C3%A9solution%20DNS/README.md) : diagnostic réseau avec PowerShell, DNS, TCP et HTTP, isolation de la cause d'un échec de résolution et traitement du ticket GLPI.
-- [L007 — Inventaire PowerShell et contrôle du parc GLPI](./Entreprise/Preuves/L007%20-%20Inventaire%20PowerShell%20et%20contr%C3%B4le%20du%20parc%20GLPI/README.md) : inventaire matériel et système avec PowerShell, interrogation CIM, contrôle des volumes et vérification de l'unicité des actifs dans GLPI.
-- [L006 — Déménagement du siège et évolution du réseau](./Entreprise/Preuves/L006%20-%20D%C3%A9m%C3%A9nagement%20du%20si%C3%A8ge%20et%20%C3%A9volution%20du%20r%C3%A9seau/README.md) : mise à jour du parc dans GLPI, segmentation VLAN, routage inter-VLAN et isolation du réseau invité par ACL.
-- [L003 — Traitement d'une demande utilisateur](./Entreprise/Preuves/L003%20-%20Traitement%20d'une%20demande%20utilisateur/README.md) : traitement d'un ticket GLPI, diagnostic documentaire et test de restauration contrôlé.
-- [L005 — Vérification technique de l'intégrité documentaire](./Entreprise/Preuves/L005%20-%20V%C3%A9rification%20technique%20de%20l'int%C3%A9grit%C3%A9%20documentaire/README.md) : recette CMD reproductible avec comparaison binaire et contrôle SHA-256.
-- [L001 — Création de l'entreprise et du service informatique](./Entreprise/Preuves/L001%20-%20Cr%C3%A9ation%20de%20l'entreprise%20et%20du%20service%20informatique/README.md) et [L002 — Construction et validation du réseau](./Entreprise/Preuves/L002%20-%20Construction%20et%20validation%20du%20r%C3%A9seau/README.md) : fondations GLPI, inventaire et LAN Cisco documenté.
+Cette sélection présente les réalisations les plus représentatives des compétences mises en pratique. L'ensemble des missions reste accessible dans le portfolio technique.
+
+| Réalisation | Compétences et résultats |
+|---|---|
+| [L013 — Intégration de GLPI à Active Directory via LDAPS](./Entreprise/Preuves/L013%20-%20Int%C3%A9grer%20GLPI%20%C3%A0%20Active%20Directory%20via%20LDAPS/README.md) | Intégration Windows–Linux, diagnostic réseau, PKI, certificats, TLS 1.3, authentification sécurisée et migration d'un utilisateur pilote avec conservation de son profil et de son historique GLPI. |
+| [L011 — Intégration d'un poste Windows au domaine Active Directory](./Entreprise/Preuves/L011%20-%20Int%C3%A9gration%20d'un%20poste%20Windows%20au%20domaine%20Active%20Directory/README.md) | Déploiement de Windows 11 Entreprise sous Hyper-V, diagnostic et correction d'un incident réseau, jonction au domaine, validation des droits utilisateurs et résolution du ticket GLPI. |
+| [L006 — Déménagement du siège et évolution du réseau](./Entreprise/Preuves/L006%20-%20D%C3%A9m%C3%A9nagement%20du%20si%C3%A8ge%20et%20%C3%A9volution%20du%20r%C3%A9seau/README.md) | Segmentation VLAN, trunk, routage inter-VLAN, isolation du réseau invité par ACL et actualisation du parc informatique. |
+| [L010 — Administration des identités Active Directory](./Entreprise/Preuves/L010%20-%20Administration%20des%20identit%C3%A9s%20Active%20Directory/README.md) | Structuration des OU, gestion de 15 identités, provisionnement en lot de dix comptes avec PowerShell, contrôle des attributs et séparation des comptes administratifs. |
+| [L009 — Déploiement du contrôleur de domaine AD DS et DNS](./Entreprise/Preuves/L009%20-%20D%C3%A9ploiement%20du%20contr%C3%B4leur%20de%20domaine%20AD%20DS%20et%20DNS/README.md) | Installation de Windows Server 2025 sous Hyper-V, création d'une forêt Active Directory, validation des services AD DS, DNS et Kerberos ainsi que des enregistrements A et SRV. |
 
 ## Portfolio technique
 
-### [Consulter les missions et les preuves techniques](./Entreprise/Preuves/)
+### [Consulter l'intégralité des missions et des preuves techniques](./Entreprise/Preuves/)
 
-Chaque mission est accompagnée d'une documentation présentant le contexte métier, les configurations, les commandes, les tests, les difficultés rencontrées et les résultats obtenus.
+Chaque mission est accompagnée d'une documentation présentant :
+
+- Le contexte métier et les objectifs de l'intervention.
+- Les configurations techniques réalisées.
+- Les commandes et outils utilisés.
+- Les incidents et difficultés rencontrés.
+- Les méthodes de diagnostic et les solutions apportées.
+- Les tests et résultats obtenus.
 
 Selon les interventions, les preuves comprennent des captures d'écran, des tickets GLPI, des fichiers de configuration, des maquettes réseau, des scripts et des rapports de validation.
+
+## État actuel de l'infrastructure
+
+Les composants suivants ont fait l'objet de configurations et de validations documentées dans le laboratoire.
+
+| Composant | Réalisation |
+|---|---|
+| GLPI | Gestion des incidents, demandes, utilisateurs et actifs informatiques |
+| Cisco Packet Tracer | Simulation du réseau, segmentation VLAN, routage et ACL |
+| Hyper-V | Infrastructure de virtualisation et commutateurs virtuels |
+| Windows Server 2025 | Contrôleur de domaine AD DS et serveur DNS |
+| Active Directory | Organisation des OU, utilisateurs et comptes de service |
+| Windows 11 | Poste pilote intégré au domaine |
+| Debian | Hébergement de GLPI et administration des services Linux |
+| LDAPS | Authentification sécurisée entre GLPI et Active Directory, validée pour un utilisateur pilote |
+| PKI et TLS | Création d'une autorité de certification de laboratoire et établissement de la chaîne de confiance |
 
 ## Domaines techniques
 
@@ -50,7 +73,7 @@ Selon les interventions, les preuves comprennent des captures d'écran, des tick
 | Identités et accès | Active Directory, GPO, Entra ID, MFA, RBAC, accès conditionnel |
 | Microsoft 365 | Exchange Online, Teams, SharePoint, OneDrive |
 | Modern Workplace | Intune, Autopilot, Windows 365, macOS, iOS, Android Enterprise |
-| Cybersécurité | Microsoft Defender, Purview, BitLocker, LAPS, DLP |
+| Cybersécurité | PKI, LDAPS, TLS, Microsoft Defender, Purview, BitLocker, LAPS, DLP |
 | Automatisation | PowerShell, Bash, Python, CMD, Microsoft Graph, KQL |
 | Intelligence artificielle | Microsoft 365 Copilot, Copilot Studio, gouvernance des agents |
 
@@ -120,7 +143,13 @@ Les ressources sont mobilisées selon les besoins des missions et les prérequis
 
 ## Certifications et développement professionnel
 
-NovaDesk complète la préparation et la mise en pratique des compétences associées aux référentiels CompTIA A+, ITIL, Cisco CCNA, Microsoft MD-102 et Microsoft AB-650.
+NovaDesk complète la préparation et la mise en pratique des compétences associées aux référentiels :
+
+- CompTIA A+
+- ITIL
+- Cisco CCNA
+- Microsoft MD-102
+- Microsoft AB-650
 
 ## Sécurité et confidentialité
 
